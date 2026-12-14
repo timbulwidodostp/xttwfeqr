@@ -1,4 +1,11 @@
-D 'DEA': Data envelopment analysis
+D 'xttwfeqr': Two-way fixed-effects panel quantile regression with analytic and split-panel jackknife bias correction Use xttwfeqr With STATA 19
 D
-F dea.ado
-F dea.sthlp
+F xtfeqiv.sthlp
+F xtfeqiv_methods.sthlp
+F xtfeqivplot.ado
+F xtfeqivplot.sthlp
+F xttwfeqr.ado
+F xttwfeqr.sthlp
+F xttwfeqr_methods.sthlp
+F xttwfeqrplot.ado
+F xttwfeqrplot.sthlp
